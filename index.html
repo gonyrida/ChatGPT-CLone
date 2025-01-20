@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chat-Gpt</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <section class="container">
+      <section class="aside">
+        <div class="navbar">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path
+              fill="currentColor"
+              d="M5 21q-.825 0-1.412-.587T3 19V6.525q0-.35.113-.675t.337-.6L4.7 3.725q.275-.35.687-.538T6.25 3h11.5q.45 0 .863.188t.687.537l1.25 1.525q.225.275.338.6t.112.675V19q0 .825-.587 1.413T19 21zm.4-15h13.2l-.85-1H6.25zM16 8H8v8l4-2l4 2z"
+            />
+          </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <g
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+            >
+              <path d="M12.5 22H18a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v9.5" />
+              <path
+                d="M14 2v4a2 2 0 0 0 2 2h4m-6.622 7.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"
+              />
+            </g>
+          </svg>
+        </div>
+        <div class="main">
+          <div class="d-flex">
+            <div class="d-flex-box">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+                <path
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linejoin="round"
+                  d="M18.38 27.94v-14.4l11.19-6.46c6.2-3.58 17.3 5.25 12.64 13.33"
+                />
+                <path
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linejoin="round"
+                  d="m18.38 20.94l12.47-7.2l11.19 6.46c6.2 3.58 4.1 17.61-5.23 17.61"
+                />
+                <path
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linejoin="round"
+                  d="m24.44 17.44l12.47 7.2v12.93c0 7.16-13.2 12.36-17.86 4.28"
+                />
+                <path
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linejoin="round"
+                  d="M30.5 21.2v14.14L19.31 41.8c-6.2 3.58-17.3-5.25-12.64-13.33"
+                />
+                <path
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linejoin="round"
+                  d="m30.5 27.94l-12.47 7.2l-11.19-6.46c-6.21-3.59-4.11-17.61 5.22-17.61"
+                />
+                <path
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linejoin="round"
+                  d="m24.44 31.44l-12.47-7.2V11.31c0-7.16 13.2-12.36 17.86-4.28"
+                />
+              </svg>
+              <p>Chat-GPT</p>
+            </div>
+            <div class="d-flex-box">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <g
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M12.5 22H18a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v9.5"
+                  />
+                  <path
+                    d="M14 2v4a2 2 0 0 0 2 2h4m-6.622 7.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"
+                  />
+                </g>
+              </svg>
+              <p>Write for me</p>
+            </div>
+            <div class="d-flex-box">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+                <path
+                  fill="currentColor"
+                  d="M104 42H56a14 14 0 0 0-14 14v48a14 14 0 0 0 14 14h48a14 14 0 0 0 14-14V56a14 14 0 0 0-14-14m2 62a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2V56a2 2 0 0 1 2-2h48a2 2 0 0 1 2 2Zm94-62h-48a14 14 0 0 0-14 14v48a14 14 0 0 0 14 14h48a14 14 0 0 0 14-14V56a14 14 0 0 0-14-14m2 62a2 2 0 0 1-2 2h-48a2 2 0 0 1-2-2V56a2 2 0 0 1 2-2h48a2 2 0 0 1 2 2Zm-98 34H56a14 14 0 0 0-14 14v48a14 14 0 0 0 14 14h48a14 14 0 0 0 14-14v-48a14 14 0 0 0-14-14m2 62a2 2 0 0 1-2 2H56a2 2 0 0 1-2-2v-48a2 2 0 0 1 2-2h48a2 2 0 0 1 2 2Zm94-62h-48a14 14 0 0 0-14 14v48a14 14 0 0 0 14 14h48a14 14 0 0 0 14-14v-48a14 14 0 0 0-14-14m2 62a2 2 0 0 1-2 2h-48a2 2 0 0 1-2-2v-48a2 2 0 0 1 2-2h48a2 2 0 0 1 2 2Z"
+                />
+              </svg>
+              <p>Write for me</p>
+            </div>
+          </div>
+          <section class="today">
+            <small>today</small>
+            <p>Understanding Clone</p>
+            <p>Hello Greeting</p>
+            <p>Benefits and Conce</p>
+            <p>CSS Flexbox Alignm</p>
+          </section>
+          <section class="prevois">
+            <small>prevois 7 days</small>
+            <p>CSS Positioning</p>
+            <p>Fix Video HTML CSS</p>
+            <p>Title: User Request</p>
+            <p>Full Stack Dev</p>
+          </section>
+        </div>
+      </section>
+      <section class="chat-box">
+        <div class="nav">
+          <div class="logo">
+            <h1>ChatGPT</h1>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="1rem"
+              height="1rem"
+              viewBox="0 0 24 24"
+            >
+              <g fill="none" fill-rule="evenodd">
+                <path
+                  d="M24 0v24H0V0zM12.593 23.258l-.011.002l-.071.035l-.02.004l-.014-.004l-.071-.035q-.016-.005-.024.005l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427q-.004-.016-.017-.018m.265-.113l-.013.002l-.185.093l-.01.01l-.003.011l.018.43l.005.012l.008.007l.201.093q.019.005.029-.008l.004-.014l-.034-.614q-.005-.019-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014l-.034.614q.001.018.017.024l.015-.002l.201-.093l.01-.008l.004-.011l.017-.43l-.003-.012l-.01-.01z"
+                />
+                <path
+                  fill="currentColor"
+                  d="M13.06 16.06a1.5 1.5 0 0 1-2.12 0l-5.658-5.656a1.5 1.5 0 1 1 2.122-2.121L12 12.879l4.596-4.596a1.5 1.5 0 0 1 2.122 2.12l-5.657 5.658Z"
+                />
+              </g>
+            </svg>
+            <div class="dropdowm">
+              <div class="drop">
+                <div class="menu">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.5"
+                      d="m4.635 14.415l1.039-2.203a.357.357 0 0 1 .652 0l1.04 2.203l2.323.356c.298.045.416.429.2.649l-1.68 1.713l.396 2.421c.051.311-.26.548-.527.401L6 18.812l-2.078 1.143c-.267.147-.578-.09-.527-.4l.396-2.422l-1.68-1.713c-.217-.22-.098-.604.2-.65zm12 0l1.039-2.203a.357.357 0 0 1 .652 0l1.04 2.203l2.323.356c.298.045.416.429.2.649l-1.68 1.713l.396 2.421c.051.311-.26.548-.527.401L18 18.812l-2.078 1.143c-.267.147-.578-.09-.527-.4l.396-2.422l-1.68-1.713c-.216-.22-.098-.604.2-.65zm-6-9l1.039-2.203a.357.357 0 0 1 .652 0l1.04 2.203l2.323.356c.298.045.416.429.2.649l-1.68 1.713l.396 2.421c.051.311-.26.548-.527.401L12 9.812l-2.078 1.143c-.267.147-.578-.09-.527-.4l.396-2.422l-1.68-1.713c-.217-.22-.098-.604.2-.65z"
+                    />
+                  </svg>
+                  <div class="text">
+                    <h3>ChatGPT Plus</h3>
+                    <p>our smartest model & more</p>
+                  </div>
+                </div>
+                <a href="#">Upgrade</a>
+              </div>
+              <div class="drop">
+                <div class="menu">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="1rem"
+                    height="1rem"
+                    viewBox="0 0 24 24"
+                  >
+                    <g fill="none" stroke="currentColor" stroke-width="1.5">
+                      <path
+                        stroke-linecap="round"
+                        d="M21.995 13.52c-.052-.6-.539-1.206-1.351-1.77m1.351 1.77c.027.308-.062.596-.252.861c-.386.536-1.191.976-2.3 1.289c1.657-.468 2.634-1.218 2.552-2.15Zm0 0a1.4 1.4 0 0 0-.09-.38a2.246 2.246 0 0 0-.433-.678c-.356-.4-.882-.788-1.543-1.152m2.066 2.21c.095 1.09-1.258 1.932-3.454 2.364m2.103-4.134c-1.787-1.241-5.153-2.282-8.948-2.63c-5.52-.507-9.86.64-9.691 2.564m18.639.066c-.559-.388-1.271-.757-2.103-1.09c.51.205.976.422 1.388.65m-17.924.374a1.4 1.4 0 0 0 .09.38c.087.228.234.455.433.679c.356.399.882.787 1.543 1.152m-2.066-2.211c-.082-.932.895-1.682 2.553-2.15c-1.11.313-1.915.753-2.3 1.29a1.25 1.25 0 0 0-.253.86Zm0 0c.052.601.539 1.207 1.351 1.77m.715.44c.412.228.878.446 1.388.65c-.831-.333-1.544-.702-2.103-1.09m.715.44c.95.524 2.181.997 3.594 1.377m-4.309-1.816c1.157.803 2.976 1.522 5.144 2.024m11.43-4.17c-.951-.523-2.182-.996-3.595-1.375"
+                        opacity="0.5"
+                      />
+                      <path
+                        stroke-linecap="round"
+                        d="M15.274 4.85c.26-.163.511-.305.753-.423c.881-.43 1.637-.55 2.175-.29c.276.133.478.358.61.661c.122.284.184.635.188 1.044m-3.726-.991c-1.814 1.145-3.998 3.363-5.892 6.141c-3.143 4.61-4.301 9.022-2.594 9.867M15.274 4.85c-.388.245-.794.54-1.21.879m-7.277 15.13l.01.005c.114.055.237.093.369.114c.237.04.502.025.791-.037c.516-.11 1.105-.377 1.741-.775c.15-.093.3-.194.454-.301c.256-.18.518-.378.784-.595l1.175-.954m-5.324 2.543c-.826-.409-.981-1.652-.566-3.348M18.778 7.49c.15-.615.226-1.17.222-1.647m0 0c.007.856-.241 1.962-.719 3.213"
+                      />
+                      <path
+                        d="M11.765 14.281c-.014-.91-.02-1.365.266-1.531c.287-.166.678.068 1.46.535l.202.12c.222.134.333.2.455.215c.123.016.242-.021.482-.096l.218-.067c.843-.262 1.264-.393 1.518-.16c.253.235.17.679.005 1.566l-.042.23c-.047.252-.07.379-.043.502c.028.123.104.23.256.442l.138.194c.535.749.802 1.123.672 1.433c-.13.31-.573.351-1.456.433l-.229.021c-.25.023-.376.035-.482.096c-.105.06-.178.163-.323.369l-.133.187c-.512.725-.768 1.087-1.102 1.045c-.334-.042-.525-.461-.906-1.298l-.098-.217c-.109-.238-.163-.357-.256-.443c-.093-.085-.213-.128-.455-.214l-.22-.078c-.852-.3-1.278-.45-1.354-.787c-.076-.337.248-.636.897-1.235l.167-.155c.184-.17.277-.256.324-.37c.048-.113.046-.243.042-.501z"
+                      />
+                    </g>
+                  </svg>
+                  <div class="text">
+                    <h3>ChatGPT</h3>
+                    <p>Greate for everyone</p>
+                  </div>
+                </div>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="1rem"
+                  height="1rem"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10s10-4.5 10-10S17.5 2 12 2m-2 15l-5-5l1.41-1.41L10 14.17l7.59-7.59L19 8z"
+                  />
+                </svg>
+              </div>
+              <br />
+              <div class="hr"></div>
+              <br />
+              <div class="drop">
+                <div class="menu">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="1rem"
+                    height="1rem"
+                    viewBox="0 0 24 24"
+                  >
+                    <g
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-width="1.5"
+                        d="M12 21a9 9 0 1 0-8-4.873L3 21l4.873-1c1.236.639 2.64 1 4.127 1"
+                      />
+                      <path
+                        stroke-width="2.25"
+                        d="M7.5 12h.01v.01H7.5zm4.5 0h.01v.01H12zm4.5 0h.01v.01h-.01z"
+                      />
+                    </g>
+                  </svg>
+                  <div class="text">
+                    <h3>temporary Chat</h3>
+                    <!-- <p>Greate for everyone</p> -->
+                  </div>
+                </div>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="2rem"
+                  height="2rem"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M16 15.5a3.496 3.496 0 0 0 3.464-3.868A3.496 3.496 0 0 0 16 8.5a3.496 3.496 0 0 0-3.464 3.868A3.496 3.496 0 0 0 16 15.5"
+                  />
+                  <path
+                    fill="currentColor"
+                    fill-rule="evenodd"
+                    d="M15.926 18.75H8.074a6.75 6.75 0 0 1 0-13.5h7.852a6.75 6.75 0 0 1 0 13.5m0-1.5a5.25 5.25 0 1 0 0-10.5H8.074a5.25 5.25 0 0 0 0 10.5z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="icon">
+            <img src="image/1.jpg" alt="" />
+          </div>
+        </div>
+        <div class="content">
+          <div class="gpt">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="3rem"
+              height="3rem"
+              viewBox="0 0 48 48"
+            >
+              <path
+                fill="none"
+                stroke="currentColor"
+                stroke-linejoin="round"
+                d="M18.38 27.94v-14.4l11.19-6.46c6.2-3.58 17.3 5.25 12.64 13.33"
+              />
+              <path
+                fill="none"
+                stroke="currentColor"
+                stroke-linejoin="round"
+                d="m18.38 20.94l12.47-7.2l11.19 6.46c6.2 3.58 4.1 17.61-5.23 17.61"
+              />
+              <path
+                fill="none"
+                stroke="currentColor"
+                stroke-linejoin="round"
+                d="m24.44 17.44l12.47 7.2v12.93c0 7.16-13.2 12.36-17.86 4.28"
+              />
+              <path
+                fill="none"
+                stroke="currentColor"
+                stroke-linejoin="round"
+                d="M30.5 21.2v14.14L19.31 41.8c-6.2 3.58-17.3-5.25-12.64-13.33"
+              />
+              <path
+                fill="none"
+                stroke="currentColor"
+                stroke-linejoin="round"
+                d="m30.5 27.94l-12.47 7.2l-11.19-6.46c-6.21-3.59-4.11-17.61 5.22-17.61"
+              />
+              <path
+                fill="none"
+                stroke="currentColor"
+                stroke-linejoin="round"
+                d="m24.44 31.44l-12.47-7.2V11.31c0-7.16 13.2-12.36 17.86-4.28"
+              />
+            </svg>
+          </div>
+          <div class="box">
+            <div class="box-cart">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="1.5rem"
+                height="1.5rem"
+                viewBox="0 0 21 21"
+              >
+                <path
+                  fill="none"
+                  stroke="#CB8BD0"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M17 4a2.121 2.121 0 0 1 0 3l-9.5 9.5l-4 1l1-3.944l9.504-9.552a2.116 2.116 0 0 1 2.864-.125zM9.5 17.5h8m-2-11l1 1"
+                />
+              </svg>
+              <p>Content Calendar for TixTok</p>
+            </div>
+            <div class="box-cart">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="1.5rem"
+                height="1.5rem"
+                viewBox="0 0 24 24"
+              >
+                <g fill="none">
+                  <path
+                    fill="#cfda2f"
+                    d="m10.211 20.106l-.223.447zm-1.067-4.42l-.462.19zm-.226-.452l-.395.306zm6.164 0l.395.306zM17.5 10c0 1.8-.865 3.4-2.204 4.403l.6.8A6.491 6.491 0 0 0 18.5 10zM12 4.5a5.5 5.5 0 0 1 5.5 5.5h1A6.5 6.5 0 0 0 12 3.5zM6.5 10A5.5 5.5 0 0 1 12 4.5v-1A6.5 6.5 0 0 0 5.5 10zm2.204 4.403A5.49 5.49 0 0 1 6.5 10h-1a6.491 6.491 0 0 0 2.604 5.203zm1.793 5.35a11.797 11.797 0 0 0-.891-4.258l-.924.382c.51 1.234.788 2.556.816 3.897zm3.068-.095a3.5 3.5 0 0 1-3.13 0l-.447.895a4.5 4.5 0 0 0 4.024 0zm.83-4.163a11.797 11.797 0 0 0-.892 4.259l1 .02c.027-1.341.305-2.663.815-3.897zm-.383 5.058a.89.89 0 0 0 .49-.779l-1-.02a.11.11 0 0 1 .063-.096zm-4.514-.779a.89.89 0 0 0 .49.779l.447-.895a.11.11 0 0 1 .062.095zm-1.394-4.57c.318.238.39.297.42.336l.79-.613c-.135-.174-.353-.33-.61-.524zm1.502.29c-.087-.21-.16-.396-.292-.567l-.79.613c.032.042.054.086.158.337zm5.69-1.09c-.257.192-.475.35-.61.523l.79.613c.03-.039.101-.098.42-.337zm.022 1.473c.104-.251.126-.295.159-.337l-.79-.613c-.133.171-.206.358-.293.568z"
+                  />
+                  <path stroke="#cfda2f" d="M14.5 16.5a6.732 6.732 0 0 1-5 0" />
+                  <path
+                    stroke="#cfda2f"
+                    stroke-linecap="round"
+                    d="M11 14V9.75c0-.69-.56-1.25-1.25-1.25v0c-.69 0-1.25.56-1.25 1.25v0c0 .69.56 1.25 1.25 1.25h4.5c.69 0 1.25-.56 1.25-1.25v0c0-.69-.56-1.25-1.25-1.25v0c-.69 0-1.25.56-1.25 1.25V14"
+                  />
+                </g>
+              </svg>
+              <p>with kids' art Fun fact</p>
+            </div>
+            <div class="box-cart">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="1.5rem"
+                height="1.5rem"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  fill="none"
+                  stroke="#2fda3a"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M2 22h20M6.36 17.4L4 17l-2-4l1.1-.55a2 2 0 0 1 1.8 0l.17.1a2 2 0 0 0 1.8 0L8 12L5 6l.9-.45a2 2 0 0 1 2.09.2l4.02 3a2 2 0 0 0 2.1.2l4.19-2.06a2.4 2.4 0 0 1 1.73-.17L21 7a1.4 1.4 0 0 1 .87 1.99l-.38.76c-.23.46-.6.84-1.07 1.08L7.58 17.2a2 2 0 0 1-1.22.18Z"
+                />
+              </svg>
+              <p>What to do with kids' art</p>
+            </div>
+            <div class="box-cart">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="1.5rem"
+                height="1.5rem"
+                viewBox="0 0 24 24"
+              >
+                <circle cx="7" cy="11" r="1" fill="#2fb8da" />
+                <path
+                  fill="#2fb8da"
+                  d="M21.585 7.188a.995.995 0 0 0-.901-.137l-1.707.568A3.004 3.004 0 0 0 16 4.999H5c-1.654 0-3 1.347-3 3v6c0 1.653 1.346 3 3 3h3v1.111l.008.09c.066.738.381 1.423.887 1.928c.562.562 1.311.872 2.104.872s1.542-.31 2.104-.87c.574-.577.898-1.346.896-2.113V17h2a3.01 3.01 0 0 0 2.978-2.62l1.707.568c.303.104.64.051.9-.138a.997.997 0 0 0 .415-.812v-6a1 1 0 0 0-.414-.81M12 18.023a.995.995 0 0 1-.309.689a.976.976 0 0 1-1.382 0a1.115 1.115 0 0 1-.309-.691V16h2zM17 14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h11a1 1 0 0 1 1 1zm3-1.389s-1.895-.605-2-.605V9.994c.105 0 2-.605 2-.605z"
+                />
+              </svg>
+              <p>Message to comfort a friend</p>
+            </div>
+          </div>
+          <div class="search">
+            <svg
+              class="svg-1"
+              xmlns="http://www.w3.org/2000/svg"
+              width="1.58em"
+              height="1.2em"
+              viewBox="0 0 42 32"
+            >
+              <path
+                fill="white"
+                d="M33.958 12.988C33.531 6.376 28.933 0 20.5 0C12.787 0 6.839 5.733 6.524 13.384C2.304 14.697 0 19.213 0 22.5C0 27.561 4.206 32 9 32h6.5a.5.5 0 0 0 0-1H9c-4.262 0-8-3.972-8-8.5C1 19.449 3.674 14 9 14h1.5a.5.5 0 0 0 0-1H9c-.509 0-.99.057-1.459.139C7.933 7.149 12.486 1 20.5 1C29.088 1 33 7.739 33 14v1.5a.5.5 0 0 0 1 0v-1.509c3.019.331 7 3.571 7 8.509c0 3.826-3.691 8.5-8 8.5h-7.5c-3.238 0-4.5-1.262-4.5-4.5V12.783l4.078 4.07a.5.5 0 1 0 .708-.706l-4.461-4.452c-.594-.592-1.055-.592-1.648 0l-4.461 4.452a.5.5 0 0 0 .707.707L20 12.783V26.5c0 3.804 1.696 5.5 5.5 5.5H33c4.847 0 9-5.224 9-9.5c0-5.167-4.223-9.208-8.042-9.512"
+              />
+            </svg>
+            <input type="search" name="" id="" placeholder="Message Chat-GPT" />
+            <svg
+              class="svg-2"
+              xmlns="http://www.w3.org/2000/svg"
+              width="2.2em"
+              height="2.2em"
+              viewBox="0 0 24 24"
+            >
+              <path
+                fill="black"
+                d="M12 2c5.5 0 10 4.5 10 10s-4.5 10-10 10S2 17.5 2 12S6.5 2 12 2m4 15v-2H8v2zm0-7l-4-4l-4 4h2.5v4h3v-4z"
+              />
+            </svg>
+          </div>
+        </div>
+      </section>
+    </section>
+  </body>
+</html>
